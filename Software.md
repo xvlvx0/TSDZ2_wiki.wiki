@@ -3,14 +3,13 @@
 The steps are shown for OSX but for other operating systems the steps are also applicable.
 
 ## Step 1 - Install JDK
-Download and install the most current version of jdk (Java Development Kit) from the site: > https://www.oracle.com/technetwork/java/javase/downloads/index.html
+Download and install the most current version of jdk (Java Development Kit) from the site: [link](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 ## Step 2 - Install Eclipse
-Download and install Eclipse prepared for C/C++ development: "Eclipse IDE for C/C++ Developers" from the website: https://www.eclipse.org/downloads/packages/
-After installing you can close Eclipse.
+Download and install Eclipse prepared for C/C++ development: "Eclipse IDE for C/C++ Developers" from the website: [link](https://www.eclipse.org/downloads/packages/). After installing you can close Eclipse.
 
 Step 3 - Install ARM toolchain
-Download and the GNU ARM toolchain from the website: "https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads"
+Download and the GNU ARM toolchain from the website: [link](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 Put in a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
 There you unpack the package. Use your command line tool of choice to go to this folder and dive into the 'bin' folder, run the command "arm-none-eabi-gcc --version". If this shows the below code then the toolchain is working.
 
@@ -21,7 +20,7 @@ Once the sync is completed you can find in the left pane in the tree the "STMicr
 When the installation is done you can close the packs windows (on the right most icon right mouse click a choose close)
 
 Step 5 - Import project from Github.
-Open a browser and navigate to the github site and into the "OpenSource-EBike-firmware/Color_LCD" click on the clone/copy dropdown arrow and copy the 'url'.
+Open a browser and navigate to the OpenSource-EBike-firmware github site ([link](https://github.com/OpenSource-EBike-firmware)) and into the "Color_LCD" repository click on the clone/copy dropdown arrow and copy the 'url'.
 Open Eclipse and click in the menu bar on 'File' and navigate to 'import'. Search for the option "Git", unfold it and select "Projects from Git", click 'Next'. Select the option "Clone URL", click 'Next', the URL is automatically pasted, if not, copy and paste it yourself. Click 'Next'. Select the 'master' repository, click 'Next', change the location as you like and make sure the 'master' branch is selected. Click 'Next'. Select the option button 'Import existing Eclipse projects' and uncheck the 'search for nested projects' and click 'Finish'.
 
 
