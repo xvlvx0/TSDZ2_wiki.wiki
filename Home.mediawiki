@@ -34,9 +34,8 @@ Then type "GNU ARM" in the search field, the top result should show "GNU ARM Ecl
 When Eclipse is restarted close the welcome screen and click in the toolbar on the icon "Packs".
 [[images/Eclipse_Packages_Sync.png]]
 In the new window click on the double arrow sync icon called "Update the packages definitions from all repositories". Wait for it to sync.
-[[images/.png]]
+[[images/Eclipse_Packages_Sync.png]]
 Once the sync is completed you can find in the left pane in the tree the "STMicroelectronics" folder, unfold it and search for "STM32F1 Series". In the middle pane right click on the STM32F1xx file and click install.
-[[images/.png]]
 When the installation is done you can close the packs windows (on the right most icon right mouse click a choose close)
 [[images/Eclipse_Packages_Close.png]]
 
