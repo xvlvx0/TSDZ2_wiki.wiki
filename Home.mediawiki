@@ -23,8 +23,8 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 Download and install Eclipse prepared for C/C++ development: "Eclipse IDE for C/C++ Developers" from the website [https://www.eclipse.org/downloads/packages/ link]. After installing you can close Eclipse.
 
 
-== Step 4 - STM32 communication == 
-=== OSX - Eclipse Install STM32 tools ===
+== Step 4 - MCU communication == 
+=== Eclipse Install GNU MCU tools ===
 Start Eclipse and go to Help->Marketplace, wait for the marketplace to update. 
 [[images/Eclipse_Help_Marketplace.png]]
 
@@ -35,10 +35,13 @@ When Eclipse is restarted close the welcome screen and click in the toolbar on t
 Once the sync is completed you can find in the left pane in the tree the "STMicroelectronics" folder, unfold it and search for "STM32F1 Series". In the middle pane right click on the STM32F1xx file and click install.
 When the installation is done you can close the packs windows (on the right most icon right mouse click a choose close)
 
+=== OSX - OpenOCD ===
+...info...
+
 === Linux - OpenOCD ===
 ...info...
 
-=== Windows - ... ===
+=== Windows - OpenOCD... ===
 ...info...
 
 == Step 5 - Eclipse Import project from Github ==
