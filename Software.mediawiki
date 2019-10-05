@@ -21,7 +21,12 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 
 == Step 4 - Eclipse Install STM32 tools ==
-Start Eclipse and go to Help->Marketplace, wait for the marketplace to update. Then type "GNU ARM" in the search field, the top result should show "GNU ARM Eclipse" press the install button. Wait for it to install, Eclipse will ask for a restart, you can do so.
+Start Eclipse and go to Help->Marketplace, wait for the marketplace to update. 
+[[images/Eclipse_Help_Marketplace.png]]
+
+Then type "GNU ARM" in the search field, the top result should show "GNU ARM Eclipse" press the install button. Wait for it to install, Eclipse will ask for a restart, you can do so.
+[[images/Eclipse_Marketplace.png]]
+
 When Eclipse is restarted close the welcome screen and click in the toolbar on the icon "Packs", in the new window click on the double arrow sync icon called "Update the packages definitions from all repositories". Wait for it to sync.
 Once the sync is completed you can find in the left pane in the tree the "STMicroelectronics" folder, unfold it and search for "STM32F1 Series". In the middle pane right click on the STM32F1xx file and click install.
 When the installation is done you can close the packs windows (on the right most icon right mouse click a choose close)
