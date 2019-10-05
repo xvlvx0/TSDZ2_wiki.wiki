@@ -11,7 +11,7 @@ Download and install the GNU ARM toolchain from the website [https://developer.a
 Move the package to a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
 There you can unpack the package. Use your command line tool of choice to go to this folder and dive into the "bin" folder, run the command "arm-none-eabi-gcc --version". If this shows the below code then the toolchain is working.
 <pre style="color: silver; background: black;">
-$ bin/arm-none-eabi-gcc --version&#10;
+$ bin/arm-none-eabi-gcc --version
 arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 8-2019-q3-update)&#10;
 8.3.1 20190703 (release) [gcc-8-branch revision 273027]&#10;
 Copyright (C) 2018 Free Software Foundation, Inc.&#10;
