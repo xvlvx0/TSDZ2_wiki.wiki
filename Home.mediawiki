@@ -24,7 +24,7 @@ Download and install Eclipse prepared for C/C++ development: "Eclipse IDE for C/
 
 
 == Step 4 - STM32 communication == 
-=== 4a - OSX - Eclipse Install STM32 tools ==
+=== 4a - OSX - Eclipse Install STM32 tools ===
 Start Eclipse and go to Help->Marketplace, wait for the marketplace to update. 
 [[images/Eclipse_Help_Marketplace.png]]
 
@@ -35,10 +35,10 @@ When Eclipse is restarted close the welcome screen and click in the toolbar on t
 Once the sync is completed you can find in the left pane in the tree the "STMicroelectronics" folder, unfold it and search for "STM32F1 Series". In the middle pane right click on the STM32F1xx file and click install.
 When the installation is done you can close the packs windows (on the right most icon right mouse click a choose close)
 
-=== Step 4b - Linux - OpenOCD ===
+=== 4b - Linux - OpenOCD ===
 ...info...
 
-=== Steb 4c - Windows - ... ===
+=== 4c - Windows - ... ===
 ...info...
 
 == Step 5 - Eclipse Import project from Github ==
@@ -47,11 +47,11 @@ Open Eclipse and click in the menu bar on "File" and navigate to "import". Searc
 
 
 == Step 6 - Eclipse Compile and Flash ==
-=== Step 6a - OSX ===
+=== 6a - OSX ===
 ...info...
 
-=== Step 6b - Linux ===
+=== 6b - Linux ===
 ...info...
 
-=== Step 6c - Windows ===
+=== 6c - Windows ===
 ...info...
