@@ -10,14 +10,8 @@ Download and install Eclipse prepared for C/C++ development: "Eclipse IDE for C/
 Download and install the GNU ARM toolchain from the website [https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads link].
 Move the package to a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
 There you can unpack the package. Use your command line tool of choice to go to this folder and dive into the "bin" folder, run the command "arm-none-eabi-gcc --version". If this shows the below code then the toolchain is working.
-<code>
-$ bin/arm-none-eabi-gcc --version
-arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 8-2019-q3-update) 8.3.1 20190703 (release) [gcc-8-branch revision 273027]
-Copyright (C) 2018 Free Software Foundation, Inc.
-This is free software; see the source for copying conditions.  There is NO
-warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+<pre style="color: silver; background: black;"$ bin/arm-none-eabi-gcc --version<br>arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 8-2019-q3-update) 8.3.1 20190703 (release) [gcc-8-branch revision 273027]<br>Copyright (C) 2018 Free Software Foundation, Inc.<br>This is free software; see the source for copying conditions.  There is NO<br>warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.<br></pre>
 
-</code>
 
 == Step 4 - Install STM32 tools ==
 Start Eclipse and go to Help->Marketplace, wait for the marketplace to update. Then type "GNU ARM" in the search field, the top result should show "GNU ARM Eclipse" press the install button. Wait for it to install, Eclipse will ask for a restart, you can do so.
